@@ -1,43 +1,47 @@
-<h1 align="center">Pratik Chouragadey</h1>
-<p align="center"><strong>Project Scientist · Indian Institute of Technology Delhi</strong></p>
-<p align="center">Wireless Systems · GNSS &amp; SDR · Precision Timing · Embedded IoT · Edge AI</p>
+<p align="center">
+  <img src="./research-banner.gif" alt="Pratik Chouragadey — Project Scientist, IIT Delhi. Wireless systems, precision timing and embedded intelligence." width="1100">
+</p>
 
 <p align="center">
-  <a href="https://pratik261201.github.io/"><img alt="Academic portfolio" src="https://img.shields.io/badge/Portfolio-15576A?style=flat-square&logo=githubpages&logoColor=white"></a>
-  <a href="https://scholar.google.com/citations?user=J14FK-8AAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/pratik-chouragadey/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:pratikchouragadey26@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-475569?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://pratik261201.github.io/"><img alt="Academic portfolio" src="https://img.shields.io/badge/PORTFOLIO-146B74?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://scholar.google.com/citations?user=J14FK-8AAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/GOOGLE_SCHOLAR-3367D6?style=for-the-badge&logo=googlescholar&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/pratik-chouragadey/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:pratikchouragadey26@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-475569?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <strong>Resilient navigation · Distributed sensing · Embedded computing · Intelligent edge systems</strong>
+</p>
+<p align="center">
+  <a href="#featured-open-source-projects">Projects</a> ·
+  <a href="#research-and-professional-experience">Experience</a> ·
+  <a href="#research-publications">Publications</a> ·
+  <a href="#technical-expertise">Expertise</a>
 </p>
 
 ## About me
 
-I am a Project Scientist at IIT Delhi, working at the intersection of wireless systems, embedded computing and intelligent sensing. I enjoy translating research ideas into reproducible software, experimental hardware and practical edge systems.
+I am a **Project Scientist at IIT Delhi**, working across wireless systems, precision time synchronization, embedded computing and intelligent sensing. I translate research ideas into experimental hardware, reproducible software and practical edge systems.
 
-I completed my B.Tech in Internet of Things at Madhav Institute of Technology & Science (MITS), Gwalior, in 2026, and previously worked as a SURGE research intern at IIT Kanpur.
+I earned my B.Tech in Internet of Things from MITS Gwalior (2026) and previously conducted research at IIT Kanpur through the SURGE programme. I am interested in research collaboration and open-source engineering.
 
-My research interests include resilient navigation, precision time synchronization, RF signal processing, wireless connectivity, resource-constrained machine learning and trustworthy IoT. I am interested in research collaborations and open-source engineering.
+## Featured open-source projects
 
-## Selected open-source repositories
-
-### Wireless systems, navigation and timing
-
-| Repository | Focus | GitHub stars |
+| Repository | Research / engineering focus | Stars |
 | :--- | :--- | :---: |
-| [GPS Spoofing Simulation — HackRF](https://github.com/Pratik261201/Gps-spoofing-HackRF) | GNSS security research and controlled simulation for navigation resilience | [![Stars](https://img.shields.io/github/stars/Pratik261201/Gps-spoofing-HackRF?style=flat-square&color=15576A)](https://github.com/Pratik261201/Gps-spoofing-HackRF/stargazers) |
-| [Raspberry Pi NTP Time Sync](https://github.com/Pratik261201/raspberrypi-ntp-time-sync) | GNSS PPS-based time synchronization on embedded Linux using Chrony | [![Stars](https://img.shields.io/github/stars/Pratik261201/raspberrypi-ntp-time-sync?style=flat-square&color=15576A)](https://github.com/Pratik261201/raspberrypi-ntp-time-sync/stargazers) |
-| [NavIC/GPS Configuration Tool](https://github.com/Pratik261201/NavicGPS-Config-Tool-) | GNSS receiver configuration and dual-constellation navigation research | [![Stars](https://img.shields.io/github/stars/Pratik261201/NavicGPS-Config-Tool-?style=flat-square&color=15576A)](https://github.com/Pratik261201/NavicGPS-Config-Tool-/stargazers) |
-| [Raspberry Pi 5G — Quectel Module](https://github.com/Pratik261201/raspberry-pi-5g-quectel-module) | 5G modem integration and mobile connectivity on Raspberry Pi | [![Stars](https://img.shields.io/github/stars/Pratik261201/raspberry-pi-5g-quectel-module?style=flat-square&color=15576A)](https://github.com/Pratik261201/raspberry-pi-5g-quectel-module/stargazers) |
+| **[GPS Spoofing Simulation — HackRF](https://github.com/Pratik261201/Gps-spoofing-HackRF)** | GNSS security and controlled simulation for resilient navigation. | [![GitHub stars](https://img.shields.io/github/stars/Pratik261201/Gps-spoofing-HackRF?style=flat&color=137D80&label=stars&logo=github)](https://github.com/Pratik261201/Gps-spoofing-HackRF/stargazers) |
+| **[Jetson Nano Support](https://github.com/Pratik261201/Jetson-Nano-Support)** | Development environment and AI framework setup for NVIDIA Jetson. | [![GitHub stars](https://img.shields.io/github/stars/Pratik261201/Jetson-Nano-Support?style=flat&color=137D80&label=stars&logo=github)](https://github.com/Pratik261201/Jetson-Nano-Support/stargazers) |
+| **[Raspberry Pi NTP Time Sync](https://github.com/Pratik261201/raspberrypi-ntp-time-sync)** | GNSS PPS-based clock synchronization on embedded Linux using Chrony. | [![GitHub stars](https://img.shields.io/github/stars/Pratik261201/raspberrypi-ntp-time-sync?style=flat&color=137D80&label=stars&logo=github)](https://github.com/Pratik261201/raspberrypi-ntp-time-sync/stargazers) |
+| **[Voice-Activated AI Personal Assistant](https://github.com/Pratik261201/Voice-Activated-AI-Personal-Assistant)** | Speech-driven automation and intelligent personal assistance. | [![GitHub stars](https://img.shields.io/github/stars/Pratik261201/Voice-Activated-AI-Personal-Assistant?style=flat&color=137D80&label=stars&logo=github)](https://github.com/Pratik261201/Voice-Activated-AI-Personal-Assistant/stargazers) |
+| **[IoT Projects](https://github.com/Pratik261201/IoT_Projects)** | Embedded development, sensor integration and applied IoT experiments. | [![GitHub stars](https://img.shields.io/github/stars/Pratik261201/IoT_Projects?style=flat&color=137D80&label=stars&logo=github)](https://github.com/Pratik261201/IoT_Projects/stargazers) |
 
-### Embedded AI and applied IoT
+[Explore all public repositories →](https://github.com/Pratik261201?tab=repositories)
 
-| Repository | Focus | GitHub stars |
-| :--- | :--- | :---: |
-| [Jetson Nano Support](https://github.com/Pratik261201/Jetson-Nano-Support) | Development environment, CUDA and AI framework setup for NVIDIA Jetson | [![Stars](https://img.shields.io/github/stars/Pratik261201/Jetson-Nano-Support?style=flat-square&color=15576A)](https://github.com/Pratik261201/Jetson-Nano-Support/stargazers) |
-| [Open Number Plate Recognition](https://github.com/Pratik261201/Open-Number-Plate-Recognition) | Edge computer vision, vehicle and plate detection, OCR and tracking | [![Stars](https://img.shields.io/github/stars/Pratik261201/Open-Number-Plate-Recognition?style=flat-square&color=15576A)](https://github.com/Pratik261201/Open-Number-Plate-Recognition/stargazers) |
-| [IoT Projects](https://github.com/Pratik261201/IoT_Projects) | Embedded development and applied IoT experiments | [![Stars](https://img.shields.io/github/stars/Pratik261201/IoT_Projects?style=flat-square&color=15576A)](https://github.com/Pratik261201/IoT_Projects/stargazers) |
-| [Voice-Activated AI Personal Assistant](https://github.com/Pratik261201/Voice-Activated-AI-Personal-Assistant) | Speech-driven automation and intelligent personal assistance | [![Stars](https://img.shields.io/github/stars/Pratik261201/Voice-Activated-AI-Personal-Assistant?style=flat-square&color=15576A)](https://github.com/Pratik261201/Voice-Activated-AI-Personal-Assistant/stargazers) |
+### Other selected project work
 
-[Explore all repositories →](https://github.com/Pratik261201?tab=repositories)
+- **NavIC/GPS configuration** — GNSS receiver configuration and dual-constellation navigation.
+- **Raspberry Pi 5G connectivity** — embedded mobile-network integration.
+- **Open Number Plate Recognition** — edge computer vision, vehicle and plate detection, OCR and tracking.
 
 ## Research and professional experience
 
@@ -49,8 +53,6 @@ My research interests include resilient navigation, precision time synchronizati
 | **IIT Kanpur** | SURGE Research Intern · May–Jul 2025 | Resilient GNSS navigation, precision timing and 5G-connected edge systems |
 | **MITS Gwalior** | Research Intern · Jul–Dec 2024 | IoT protocols, precision irrigation and smart-home systems |
 | **UniConverge Technology** | IoT & Edge AI Intern · May–Jun 2024 | Sensor monitoring, cloud integration and edge computing |
-
-Project-specific research measurements and confidential results are not included in this public profile.
 
 ## Research publications
 
@@ -65,15 +67,6 @@ Project-specific research measurements and confidential results are not included
 
 ## Technical expertise
 
-| Area | Tools and technologies |
-| :--- | :--- |
-| Wireless & RF | SDR, GNSS, RF localization, signal processing, LoRa, 5G |
-| Precision timing | GNSS PPS, PTP (IEEE 1588), PHC, NTP, Chrony |
-| Embedded & edge | Raspberry Pi, ESP32, NVIDIA Jetson, embedded Linux |
-| AI & ML | PyTorch, TensorFlow, YOLO, OpenCV, CNNs, Transformers |
-| Networking | MQTT, TCP/IP, UDP, WebSocket, Wi-Fi, TLS, Node-RED |
-| Development | Python, C/C++, Bash, Linux, Git, UART, SPI, I2C |
-
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
@@ -82,6 +75,15 @@ Project-specific research measurements and confidential results are not included
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
   <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
 </p>
+
+| Area | Tools and technologies |
+| :--- | :--- |
+| Wireless & RF | SDR, GNSS, RF localization, signal processing, LoRa, 5G |
+| Precision timing | GNSS PPS, PTP (IEEE 1588), PHC, NTP, Chrony |
+| Embedded & edge | Raspberry Pi, ESP32, NVIDIA Jetson, embedded Linux |
+| AI & ML | PyTorch, TensorFlow, YOLO, OpenCV, CNNs, Transformers |
+| Networking | MQTT, TCP/IP, UDP, WebSocket, Wi-Fi, TLS, Node-RED |
+| Development | Python, C/C++, Bash, Linux, Git, UART, SPI, I2C |
 
 ## Awards and professional service
 
